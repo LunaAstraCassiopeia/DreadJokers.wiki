@@ -1,6 +1,6 @@
 Currently, there are **15** Jokers added by this mod:
 | № | Joker | Rarity | Ability |
-| --- | :-: | --- | --- |
+| :-: | :-: | :-: | :-: |
 | 1 | ![image](https://github.com/user-attachments/assets/35cad0bb-4a4c-43cc-8898-bcfec9e1a043) <br> Dig.| $\color{SeaGreen}{Uncommon}$ | Gains $\color{Red}{X0.2}$ Mult <br> for every $\color{Periwinkle}{Spades}$ card <br> scored this round. |
 |2| ![image](https://github.com/user-attachments/assets/1a5f5a46-0ec4-45a3-b937-417722809953) <br> Plague Doctor <br>_(Credits to `@AnneBean`)_ |  $\color{SeaGreen}{Uncommon}$ | $\color{RoyalPurple}{Rots}$ all $\color{Dandelion}{consumable}$ cards <br> in possession at the <br> end of the $\color{Dandelion}{shop}$. |
 |3| ![image](https://github.com/user-attachments/assets/883eaf8a-03d9-4e29-8435-242b002e4727) <br> Eclipse |  $\color{SeaGreen}{Uncommon}$ | $\color{SeaGreen}{1\ in\ 7}$ cards are <br> drawn face down. <br> Face down cards give <br> $\color{Red}{+20}$ Mult when played. |
