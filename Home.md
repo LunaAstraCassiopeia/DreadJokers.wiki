@@ -1,0 +1,1 @@
+**The Dread Jokers** is a mod inspired by the podcast The Magnus Archives that aims to add vanilla-style jokers into Balatro.
