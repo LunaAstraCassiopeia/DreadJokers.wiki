@@ -2,7 +2,7 @@ Currently, there are **15** Jokers added by this mod:
 | Joker | Name | Rarity | Ability |
 | --- | --- | --- | --- |
 | ![image](https://github.com/user-attachments/assets/35cad0bb-4a4c-43cc-8898-bcfec9e1a043) | Dig. | Uncommon | Gains **x0.2** Mult for every **Spades** card scored this round. |
-| ![image](https://github.com/user-attachments/assets/1a5f5a46-0ec4-45a3-b937-417722809953) | Plague Doctor | Uncommon | **Rots** all **consumable** cards in possession upon leaving **shop**. |
+| ![image](https://github.com/user-attachments/assets/1a5f5a46-0ec4-45a3-b937-417722809953)\(Credits to `@AnneBean`) | Plague Doctor | Uncommon | **Rots** all **consumable** cards in possession upon leaving **shop**. |
 | ![image](https://github.com/user-attachments/assets/883eaf8a-03d9-4e29-8435-242b002e4727) | Eclipse | Uncommon | **1 in 7** cards are drawn face down. Face down cards give **+20** Mult. |
 | ![image](https://github.com/user-attachments/assets/381cd304-3425-4879-bac3-a541dde439b6) | Lightless Flame | Common | When blind is selected, **consumable** cards in possession are destroyed. This Joker gains **+3** Mult for each card destroyed. |
 | ![image](https://github.com/user-attachments/assets/8d8ec6ef-0509-4d24-a277-69dd69c1bac1) | Last Laugh | Uncommon | **x20** Mult if there are no more cards in deck. |
