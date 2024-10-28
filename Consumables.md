@@ -1,4 +1,4 @@
-Currently, there are **15** Consumables added by this mod:
+Currently, there are **3** Consumables added by this mod:
 | № | Consumable | Type | Ability |
 | :-: | :-: | :-: | :-: |
 | 1 | ![image](https://github.com/user-attachments/assets/1a66ee58-c245-4491-833b-ccd5f2140c32) <br> The Rot| $\color{RoyalPurple}{Tarot}$ | Destroys $\color{Dandelion}{1}$ <br> selected card. |
