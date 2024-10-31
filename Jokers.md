@@ -15,7 +15,7 @@ Currently, there are **15** Jokers added by this mod:
 |12| ![image](https://github.com/user-attachments/assets/b6c7ce67-7839-4be3-ae2e-d6fc4beabdb3) <br> Distortion | $\color{Cyan}{Common}$| $\color{Cyan}{It\ is\ not\ what\ it\ is.}$ |
 |13| ![image](https://github.com/user-attachments/assets/5315a699-9fb6-431e-a53c-804c1fd01ca8) <br> Nikola | $\color{Orchid}{Legendary}$ | Retriggers all $\color{Red}{Rare}$ $\color{Dandelion}{Jokers}$ |
 |14| ![image](https://github.com/user-attachments/assets/83e7c72b-55b0-4284-9184-8e8482202ea4) <br> Fallen Titan |  $\color{SeaGreen}{Uncommon}$ | Each $\color{Gray}{Stone}$ card held <br> in hand gives $\color{Cyan}{+30}$ Chips. |
-|15| ![image](https://github.com/user-attachments/assets/9749ee7c-54ee-46f2-9d58-b51d717be27e) <br> Mr. Spider |  $\color{SeaGreen}{Uncommon}$ | If hand is a single $\color{Dandelion}{\<rank\>}$ , <br> destroy it and gain $\color{Red}{x0.5}$ Mult.
+|15| ![image](https://github.com/user-attachments/assets/9749ee7c-54ee-46f2-9d58-b51d717be27e) <br> Mr. Spider |  $\color{SeaGreen}{Uncommon}$ | If hand is a single $\color{Dandelion}{\<rank\>}$ , <br> destroy it and gain $\color{Red}{X0.5}$ Mult.
 
 
 
